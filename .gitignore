@@ -1,0 +1,13 @@
+work/
+data*/
+lm_kab*/
+android_model*/
+final_v*/
+__pycache__/
+*.pt
+*.onnx
+*.wav
+*.mp3
+*.zip
+nohup.out
+/*.log

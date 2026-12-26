@@ -1,0 +1,1 @@
+0.5 x zipformer/exp_kab_adapt_bpe250 epoch 10 avg 5 + rest x init.pt (zipformer/exp_kab_huge_bpe250 epoch 34 avg 12)

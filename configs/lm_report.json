@@ -1,0 +1,36 @@
+{
+  "best_epoch": 20,
+  "dev_loss_per_token": 2.156457753135584,
+  "dev_perplexity_per_token": 8.64047668471082,
+  "dev_perplexity_per_word": 587.8639795419451,
+  "export_check": {
+    "pytorch": 2.161817820626234,
+    "lm.onnx": 2.1618215031255494,
+    "lm.int8.onnx": 2.1634022148132743
+  },
+  "settings": {
+    "train": "data_tatoeba/sentences.txt",
+    "dev": "work/icefall/egs/librispeech/ASR/data_huge/fbank/kab_cuts_dev.jsonl.gz",
+    "bpe_model": "work/icefall/egs/librispeech/ASR/data_huge/lang_bpe_250/bpe.model",
+    "out_dir": "lm_kab",
+    "dim": 512,
+    "layers": 2,
+    "dropout": 0.2,
+    "lr": 0.002,
+    "batch_size": 256,
+    "epochs": 30,
+    "patience": 3,
+    "seed": 42,
+    "device": "cuda"
+  },
+  "sha256": {
+    "data_tatoeba/sentences.txt": "eee3da9aa7469a9439f0fadf75abf8e407b176efe3826c8fcacf66eef60973b7",
+    "work/icefall/egs/librispeech/ASR/data_huge/fbank/kab_cuts_dev.jsonl.gz": "42dbbdff359c77fd9df769615acf0f0b0145a77bc6dbbe0d818368dbcf52e633",
+    "work/icefall/egs/librispeech/ASR/data_huge/lang_bpe_250/bpe.model": "d427343d59c6bf8b7c27697eef4dd9f567e4fd8ef0c37efbb3253ead9fe8bb83"
+  },
+  "versions": {
+    "python": "3.10.12",
+    "torch": "2.4.1+cu121",
+    "numpy": "2.2.6"
+  }
+}
